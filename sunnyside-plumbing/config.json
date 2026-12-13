@@ -1,0 +1,52 @@
+{
+ "business": "Sunnyside Plumbing",
+ "niche_short": "plumbing",
+ "city": "Gold Coast",
+ "phone_e164": "+61421351918",
+ "phone_display": "0421 351 918",
+ "rating": "5.0",
+ "reviews": 103,
+ "primary": "#e85d04",
+ "accent": "#ffba08",
+ "services": [
+  {
+   "name": "Blocked drain repair",
+   "note": "Clearing blockages for good."
+  },
+  {
+   "name": "Hot water installation",
+   "note": "New systems installed."
+  },
+  {
+   "name": "Hot water replacement",
+   "note": "Out with the old, in with the new."
+  },
+  {
+   "name": "Leaking taps and toilets",
+   "note": "Quick fixes for drips."
+  },
+  {
+   "name": "Gas fitting",
+   "note": "Safe, licensed gas work."
+  },
+  {
+   "name": "General plumbing",
+   "note": "Anything else around the house."
+  }
+ ],
+ "areas": [
+  "Nerang",
+  "Gold Coast",
+  "Southport",
+  "Robina",
+  "Mudgeeraba",
+  "Coomera"
+ ],
+ "theme": "light",
+ "font_display": "DM+Serif+Display",
+ "headline": "Sunny service for every *blocked drain and burst pipe.",
+ "lead": "Call or message Sunnyside Plumbing directly. Say what is going on, give your suburb and get a clear reply.",
+ "services_title": "Plumbing for the Gold Coast.",
+ "final": "Plumbing problem? Give us a call.",
+ "bg": "#fff6e8"
+}

@@ -1,0 +1,52 @@
+{
+ "business": "Building and Pest Inspectors Adelaide",
+ "niche_short": "building and pest inspections",
+ "city": "Adelaide",
+ "phone_e164": "+61401943974",
+ "phone_display": "0401 943 974",
+ "rating": "4.9",
+ "reviews": 136,
+ "primary": "#14746f",
+ "accent": "#f2a65a",
+ "services": [
+  {
+   "name": "Pre-purchase building inspections",
+   "note": "Know the condition before you buy."
+  },
+  {
+   "name": "Pest and termite inspections",
+   "note": "Check for activity and damage."
+  },
+  {
+   "name": "Combined building and pest",
+   "note": "One visit, one clear report."
+  },
+  {
+   "name": "Pre-sale inspections",
+   "note": "Sort issues before listing."
+  },
+  {
+   "name": "Dilapidation reports",
+   "note": "Record condition before works."
+  },
+  {
+   "name": "Maintenance inspections",
+   "note": "Catch problems early."
+  }
+ ],
+ "areas": [
+  "Adelaide CBD",
+  "Brompton",
+  "Glenelg",
+  "Norwood",
+  "Salisbury",
+  "Greater Adelaide"
+ ],
+ "theme": "light",
+ "font_display": "Manrope:wght@700;800",
+ "headline": "Buying a home? *Know what is inside the walls first.",
+ "lead": "Call or message Building and Pest Inspectors Adelaide directly. Share the address and get a clear reply.",
+ "services_title": "Inspections that protect your purchase.",
+ "final": "Booking a pre-purchase inspection? Call now.",
+ "bg": "#f1f6f4"
+}

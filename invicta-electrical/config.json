@@ -1,0 +1,52 @@
+{
+ "business": "Invicta Electrical Services",
+ "niche_short": "electrical",
+ "city": "Melbourne",
+ "phone_e164": "+61421923340",
+ "phone_display": "0421 923 340",
+ "rating": "5.0",
+ "reviews": 74,
+ "primary": "#ffcc00",
+ "accent": "#ff7a00",
+ "services": [
+  {
+   "name": "Power points and lighting",
+   "note": "New outlets, downlights and repairs."
+  },
+  {
+   "name": "Switchboard upgrades",
+   "note": "Safer, modern switchboards."
+  },
+  {
+   "name": "Fault finding",
+   "note": "Tracking down what keeps tripping."
+  },
+  {
+   "name": "Smoke alarms",
+   "note": "Install and compliance checks."
+  },
+  {
+   "name": "Ceiling fans",
+   "note": "Supply and installation."
+  },
+  {
+   "name": "General electrical",
+   "note": "Anything else around the home."
+  }
+ ],
+ "areas": [
+  "Melbourne CBD",
+  "Richmond",
+  "Footscray",
+  "Box Hill",
+  "Dandenong",
+  "Greater Melbourne"
+ ],
+ "theme": "dark",
+ "font_display": "Space+Grotesk:wght@600;700",
+ "headline": "Lights out? Power trouble? *Call Invicta Electrical.",
+ "lead": "Call or message Invicta Electrical Services directly. Say what is wrong, give your suburb and get a clear reply.",
+ "services_title": "Electrical work, sorted.",
+ "final": "Need an electrician in Melbourne? Call now.",
+ "bg": "#0c0e12"
+}

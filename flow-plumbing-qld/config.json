@@ -1,0 +1,52 @@
+{
+ "business": "Flow Plumbing QLD",
+ "niche_short": "plumbing",
+ "city": "Gold Coast",
+ "phone_e164": "+61407056675",
+ "phone_display": "0407 056 675",
+ "rating": "5.0",
+ "reviews": 10,
+ "primary": "#16c7b5",
+ "accent": "#ffd166",
+ "services": [
+  {
+   "name": "Blocked drains",
+   "note": "Clearing blockages and slow drains."
+  },
+  {
+   "name": "Leaking taps and toilets",
+   "note": "Fix drips before they cost you."
+  },
+  {
+   "name": "Hot water systems",
+   "note": "Repairs and replacements."
+  },
+  {
+   "name": "Gas fitting",
+   "note": "Safe, licensed gas work."
+  },
+  {
+   "name": "Burst pipes",
+   "note": "Urgent leaks stopped fast."
+  },
+  {
+   "name": "General repairs",
+   "note": "Anything else around the house."
+  }
+ ],
+ "areas": [
+  "Gold Coast",
+  "Southport",
+  "Surfers Paradise",
+  "Burleigh Heads",
+  "Robina",
+  "Coomera"
+ ],
+ "theme": "dark",
+ "font_display": "Syne:wght@700;800",
+ "headline": "Leak, drip or blocked drain? *Flow Plumbing QLD.",
+ "lead": "Call or message Flow Plumbing QLD directly. Say what is going on, give your suburb and get a clear reply.",
+ "services_title": "Plumbing jobs, sorted.",
+ "final": "Water where it should not be? Call now.",
+ "bg": "#08141a"
+}

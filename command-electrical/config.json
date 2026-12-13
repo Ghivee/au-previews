@@ -1,0 +1,52 @@
+{
+ "business": "Command Electrical",
+ "niche_short": "electrical",
+ "city": "Perth",
+ "phone_e164": "+61422570927",
+ "phone_display": "0422 570 927",
+ "rating": "5.0",
+ "reviews": 11,
+ "primary": "#3b82f6",
+ "accent": "#a3e635",
+ "services": [
+  {
+   "name": "Power points and lighting",
+   "note": "New outlets, downlights and repairs."
+  },
+  {
+   "name": "Switchboard upgrades",
+   "note": "Safer, modern switchboards."
+  },
+  {
+   "name": "Fault finding",
+   "note": "Tracking down what keeps tripping."
+  },
+  {
+   "name": "Smoke alarms",
+   "note": "Install and compliance checks."
+  },
+  {
+   "name": "Ceiling fans",
+   "note": "Supply and installation."
+  },
+  {
+   "name": "General electrical",
+   "note": "Anything else around the home."
+  }
+ ],
+ "areas": [
+  "Perth CBD",
+  "Joondalup",
+  "Fremantle",
+  "Rockingham",
+  "Armadale",
+  "Greater Perth"
+ ],
+ "theme": "dark",
+ "font_display": "Bricolage+Grotesque:wght@700;800",
+ "headline": "Take command of your power. *Call Command Electrical.",
+ "lead": "Call or message Command Electrical directly. Say what you need, give your suburb and get a clear reply.",
+ "services_title": "Electrical work, sorted.",
+ "final": "Need an electrician in Perth? Call now.",
+ "bg": "#0b1020"
+}

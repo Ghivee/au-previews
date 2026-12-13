@@ -1,0 +1,52 @@
+{
+ "business": "Lightning Mclean",
+ "niche_short": "carpet cleaning",
+ "city": "Sydney",
+ "phone_e164": "+61415145336",
+ "phone_display": "0415 145 336",
+ "rating": "5.0",
+ "reviews": 365,
+ "primary": "#0a74da",
+ "accent": "#ffb703",
+ "services": [
+  {
+   "name": "Carpet steam cleaning",
+   "note": "Deep clean for whole rooms."
+  },
+  {
+   "name": "Stain removal",
+   "note": "Wine, pet and everyday marks."
+  },
+  {
+   "name": "Upholstery cleaning",
+   "note": "Sofas and chairs refreshed."
+  },
+  {
+   "name": "Rug cleaning",
+   "note": "Gentle cleaning for rugs."
+  },
+  {
+   "name": "End of lease carpets",
+   "note": "Cleaned and ready for inspection."
+  },
+  {
+   "name": "Odour treatment",
+   "note": "Freshen up lingering smells."
+  }
+ ],
+ "areas": [
+  "Sydney CBD",
+  "Inner West",
+  "Eastern Suburbs",
+  "North Shore",
+  "Parramatta",
+  "Greater Sydney"
+ ],
+ "theme": "light",
+ "font_display": "Outfit:wght@600;800",
+ "headline": "Fresher carpets, *fast. Lightning Mclean in Sydney.",
+ "lead": "Call or message Lightning Mclean directly. Tell them the rooms and your suburb and get a clear reply.",
+ "services_title": "Carpet care, from stains to deep clean.",
+ "final": "Carpets looking tired? Call or message us.",
+ "bg": "#eef5fb"
+}

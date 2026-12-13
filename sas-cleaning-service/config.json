@@ -1,0 +1,31 @@
+{
+ "business": "SAS Cleaning Service",
+ "niche": "cleaner",
+ "niche_short": "cleaning",
+ "city": "Perth",
+ "phone_e164": "+61478367089",
+ "phone_display": "0478 367 089",
+ "rating": "5.0",
+ "reviews": 13,
+ "headline": "Cleaning you can count on in Perth",
+ "tagline": "Call or message SAS Cleaning Service directly for a fast, friendly quote.",
+ "services": [
+  "Regular home cleaning",
+  "Deep cleaning",
+  "End of lease cleaning",
+  "Commercial cleaning",
+  "Window cleaning",
+  "Post-construction cleaning"
+ ],
+ "areas": [
+  "Perth CBD",
+  "Joondalup",
+  "Fremantle",
+  "Mandurah",
+  "Armadale",
+  "Greater Perth"
+ ],
+ "primary": "#5b3fd0",
+ "accent": "#ffcf5a",
+ "ink": "#1a1633"
+}

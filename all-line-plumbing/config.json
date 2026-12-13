@@ -1,0 +1,31 @@
+{
+ "business": "All Line Plumbing",
+ "niche": "plumber",
+ "niche_short": "plumbing",
+ "city": "Parramatta",
+ "phone_e164": "+61414252681",
+ "phone_display": "0414 252 681",
+ "rating": "5.0",
+ "reviews": 22,
+ "headline": "Plumbing you can count on in Parramatta",
+ "tagline": "Call or message All Line Plumbing directly for a fast, friendly quote.",
+ "services": [
+  "Blocked drains",
+  "Leaking taps and toilets",
+  "Hot water systems",
+  "Gas fitting",
+  "Burst pipes",
+  "General plumbing repairs"
+ ],
+ "areas": [
+  "Parramatta",
+  "Westmead",
+  "Granville",
+  "Harris Park",
+  "Auburn",
+  "Greater Western Sydney"
+ ],
+ "primary": "#0b6bcb",
+ "accent": "#ffb703",
+ "ink": "#12202d"
+}

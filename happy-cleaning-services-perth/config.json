@@ -1,0 +1,31 @@
+{
+ "business": "Happy Cleaning Services",
+ "niche": "cleaner",
+ "niche_short": "cleaning",
+ "city": "Perth",
+ "phone_e164": "+61452064677",
+ "phone_display": "0452 064 677",
+ "rating": "5.0",
+ "reviews": 10,
+ "headline": "Cleaning you can count on in Perth",
+ "tagline": "Call or message Happy Cleaning Services directly for a fast, friendly quote.",
+ "services": [
+  "Regular home cleaning",
+  "Deep cleaning",
+  "End of lease cleaning",
+  "Office cleaning",
+  "Window cleaning",
+  "One-off cleans"
+ ],
+ "areas": [
+  "Perth CBD",
+  "Joondalup",
+  "Fremantle",
+  "Rockingham",
+  "Armadale",
+  "Greater Perth"
+ ],
+ "primary": "#0077b6",
+ "accent": "#ffd60a",
+ "ink": "#0b2233"
+}

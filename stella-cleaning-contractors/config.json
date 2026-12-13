@@ -1,0 +1,31 @@
+{
+ "business": "Stella Cleaning Contractors",
+ "niche": "cleaner",
+ "niche_short": "cleaning",
+ "city": "Perth",
+ "phone_e164": "+61415651968",
+ "phone_display": "0415 651 968",
+ "rating": "5.0",
+ "reviews": 26,
+ "headline": "Cleaning you can count on in Perth",
+ "tagline": "Call or message Stella Cleaning Contractors directly for a fast, friendly quote.",
+ "services": [
+  "Regular home cleaning",
+  "Deep cleaning",
+  "End of lease cleaning",
+  "Office cleaning",
+  "Window cleaning",
+  "Carpet cleaning"
+ ],
+ "areas": [
+  "Perth CBD",
+  "Joondalup",
+  "Fremantle",
+  "Rockingham",
+  "Armadale",
+  "Greater Perth"
+ ],
+ "primary": "#0f8b6d",
+ "accent": "#ffd166",
+ "ink": "#10231e"
+}

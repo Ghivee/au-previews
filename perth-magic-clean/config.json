@@ -1,0 +1,31 @@
+{
+ "business": "Perth Magic Clean",
+ "niche": "cleaner",
+ "niche_short": "cleaning",
+ "city": "Perth",
+ "phone_e164": "+61466622156",
+ "phone_display": "0466 622 156",
+ "rating": "4.8",
+ "reviews": 17,
+ "headline": "Cleaning you can count on in Perth",
+ "tagline": "Call or message Perth Magic Clean directly for a fast, friendly quote.",
+ "services": [
+  "Regular home cleaning",
+  "Deep cleaning",
+  "End of lease cleaning",
+  "Office cleaning",
+  "Carpet cleaning",
+  "Oven and kitchen cleaning"
+ ],
+ "areas": [
+  "Perth CBD",
+  "Joondalup",
+  "Fremantle",
+  "Rockingham",
+  "Midland",
+  "Greater Perth"
+ ],
+ "primary": "#d6336c",
+ "accent": "#ffe066",
+ "ink": "#2a1620"
+}

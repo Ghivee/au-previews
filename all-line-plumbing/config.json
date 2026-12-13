@@ -1,21 +1,38 @@
 {
  "business": "All Line Plumbing",
- "niche": "plumber",
  "niche_short": "plumbing",
  "city": "Parramatta",
  "phone_e164": "+61414252681",
  "phone_display": "0414 252 681",
  "rating": "5.0",
  "reviews": 22,
- "headline": "Plumbing you can count on in Parramatta",
- "tagline": "Call or message All Line Plumbing directly for a fast, friendly quote.",
+ "primary": "#ff5a1f",
+ "accent": "#ffd23f",
  "services": [
-  "Blocked drains",
-  "Leaking taps and toilets",
-  "Hot water systems",
-  "Gas fitting",
-  "Burst pipes",
-  "General plumbing repairs"
+  {
+   "name": "Blocked drains",
+   "note": "Clearing blockages and slow drains."
+  },
+  {
+   "name": "Leaking taps and toilets",
+   "note": "Fixing drips before they cost you."
+  },
+  {
+   "name": "Hot water systems",
+   "note": "Repairs and replacements."
+  },
+  {
+   "name": "Gas fitting",
+   "note": "Safe, licensed gas work."
+  },
+  {
+   "name": "Burst pipes",
+   "note": "Urgent leaks stopped fast."
+  },
+  {
+   "name": "General repairs",
+   "note": "Anything else around the house."
+  }
  ],
  "areas": [
   "Parramatta",
@@ -25,7 +42,11 @@
   "Auburn",
   "Greater Western Sydney"
  ],
- "primary": "#0b6bcb",
- "accent": "#ffb703",
- "ink": "#12202d"
+ "theme": "dark",
+ "font_display": "Bricolage+Grotesque:wght@700;800",
+ "headline": "Blocked drain? Leaking tap? *Call All Line Plumbing.",
+ "lead": "Call or message All Line Plumbing directly. Say what is wrong, give your suburb and get a clear reply.",
+ "services_title": "Plumbing jobs, sorted.",
+ "final": "Water where it should not be? Call now.",
+ "bg": "#0d0f12"
 }

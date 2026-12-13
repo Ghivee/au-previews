@@ -1,31 +1,52 @@
 {
  "business": "Perth Magic Clean",
- "niche": "cleaner",
  "niche_short": "cleaning",
  "city": "Perth",
  "phone_e164": "+61466622156",
  "phone_display": "0466 622 156",
  "rating": "4.8",
  "reviews": 17,
- "headline": "Cleaning you can count on in Perth",
- "tagline": "Call or message Perth Magic Clean directly for a fast, friendly quote.",
+ "primary": "#c2410c",
+ "accent": "#facc15",
  "services": [
-  "Regular home cleaning",
-  "Deep cleaning",
-  "End of lease cleaning",
-  "Office cleaning",
-  "Carpet cleaning",
-  "Oven and kitchen cleaning"
+  {
+   "name": "Regular home cleaning",
+   "note": "Weekly or fortnightly, your schedule."
+  },
+  {
+   "name": "Deep cleaning",
+   "note": "The corners that usually get missed."
+  },
+  {
+   "name": "End of lease cleaning",
+   "note": "Get the bond conversation started right."
+  },
+  {
+   "name": "Office cleaning",
+   "note": "Keep the workplace fresh."
+  },
+  {
+   "name": "Window cleaning",
+   "note": "Streak-free inside and out."
+  },
+  {
+   "name": "Carpet cleaning",
+   "note": "Fresher floors, less dust."
+  }
  ],
  "areas": [
   "Perth CBD",
   "Joondalup",
   "Fremantle",
   "Rockingham",
-  "Midland",
+  "Armadale",
   "Greater Perth"
  ],
- "primary": "#d6336c",
- "accent": "#ffe066",
- "ink": "#2a1620"
+ "theme": "light",
+ "font_display": "Fraunces:opsz,wght@9..144,600;9..144,800",
+ "headline": "Perth cleaning that feels a little like *magic.",
+ "lead": "Call or message Perth Magic Clean directly. Tell them the job and your suburb and get a clear reply.",
+ "services_title": "Cleaning for every kind of mess.",
+ "final": "Ready for a spotless place? Call or message us.",
+ "bg": "#fbf3ea"
 }

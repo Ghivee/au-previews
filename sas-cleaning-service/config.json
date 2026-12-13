@@ -1,31 +1,52 @@
 {
  "business": "SAS Cleaning Service",
- "niche": "cleaner",
  "niche_short": "cleaning",
  "city": "Perth",
  "phone_e164": "+61478367089",
  "phone_display": "0478 367 089",
  "rating": "5.0",
  "reviews": 13,
- "headline": "Cleaning you can count on in Perth",
- "tagline": "Call or message SAS Cleaning Service directly for a fast, friendly quote.",
+ "primary": "#4f46e5",
+ "accent": "#f59e0b",
  "services": [
-  "Regular home cleaning",
-  "Deep cleaning",
-  "End of lease cleaning",
-  "Commercial cleaning",
-  "Window cleaning",
-  "Post-construction cleaning"
+  {
+   "name": "Regular home cleaning",
+   "note": "Weekly or fortnightly, your schedule."
+  },
+  {
+   "name": "Deep cleaning",
+   "note": "The corners that usually get missed."
+  },
+  {
+   "name": "End of lease cleaning",
+   "note": "Get the bond conversation started right."
+  },
+  {
+   "name": "Office cleaning",
+   "note": "Keep the workplace fresh."
+  },
+  {
+   "name": "Window cleaning",
+   "note": "Streak-free inside and out."
+  },
+  {
+   "name": "Carpet cleaning",
+   "note": "Fresher floors, less dust."
+  }
  ],
  "areas": [
   "Perth CBD",
   "Joondalup",
   "Fremantle",
-  "Mandurah",
+  "Rockingham",
   "Armadale",
   "Greater Perth"
  ],
- "primary": "#5b3fd0",
- "accent": "#ffcf5a",
- "ink": "#1a1633"
+ "theme": "light",
+ "font_display": "Fraunces:opsz,wght@9..144,600;9..144,800",
+ "headline": "*Come home to clean. SAS handles the rest in Perth.",
+ "lead": "Call or message SAS Cleaning Service directly. Tell them the job and your suburb and get a clear reply.",
+ "services_title": "Cleaning for every kind of mess.",
+ "final": "Ready for a spotless place? Call or message us.",
+ "bg": "#f4f2fb"
 }
